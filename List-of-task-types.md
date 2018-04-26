@@ -5,7 +5,7 @@ Class name | Target type | Description | Valid until
 `TaskClaim` | `StructureController` | claims an unowned controller | creep has no claim parts or controller is claimed
 `TaskDismantle` | `Structure` | dismantles a structure | creep has no work parts or target is destroyed
 `TaskDrop` | `null`<sup>2</sup> | drops energy at a position | creep is out of energy
-`TaskFortify` | `StructureWall\|StructureRampart` | fortifies (repairs) a wall or rampart | creep is out of energy or maxHits reached
+`TaskFortify` | `Wall\|Rampart` | fortifies (repairs) a wall or rampart | creep is out of energy or maxHits reached
 `TaskGetBoosted`<sup>3</sup> | `StructureLab` | obtains a boost from a lab with a given mineralType | creep has specified number of boosts 
 `TaskGetRenewed`<sup>3</sup> | `StructureSpawn` | travels to a spawn and tells it to renew the creep | 90% max ticksTolive reached
 `TaskGoTo` | `null`<sup>2</sup> | travel to a specified position | creep is within 1 range of position and not on an exit tile
