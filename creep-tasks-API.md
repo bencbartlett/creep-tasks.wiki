@@ -6,7 +6,7 @@ Property/Method | Type | Description
 -------- | ---- | ----------- 
 `Creep.task` | `Task` | (get/set) the task assigned to a creep
 `Creep.isIdle` | `boolean` | Returns true if the creep does not have a valid task (calls `task.isValid`)
-`Creep.hasValidTask` | `boolean` | Returns true and if the creep does not have a valid task (calls `task.isValid`)
+`Creep.hasValidTask` | `boolean` | Returns true if the creep has a valid task (calls `task.isValid`)
 `Creep.run()` | `void` | Calls `creep.task.run()` if the creep has a task. (Does not check for task validity!)
 `RoomObject.targetedBy` | `Creep[]` | Returns a list of all creeps with tasks (or task parents) targeting an object 
 
