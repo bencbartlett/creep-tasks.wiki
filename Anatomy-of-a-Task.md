@@ -45,3 +45,7 @@ All tasks are constructed with a minimum of a name and a target. Tasks are seria
 In some cases it may be helpful to chain tasks together, such as telling a creep to get a resource from storage and then to deposit it in a structure. This can be done either by setting `task.parent = newTask`, which queues a `newTask` for execution, or by using `task.fork(newTask)`, which suspends the current task until `newTask` is completed. (Note that using `creep.task.fork(newTask)` is fine, but when trying to fork a task which has not yet been assigned to a creep, you will need to use `task = task.fork(newTask)`.) The example bot demonstrates using parents in the [patroller role](https://github.com/bencbartlett/creep-tasks/blob/master/examples/JavaScript/role.patroller.js).
 
 If you want to access a list of all tasks a creep is currently assigned, you can use `Task.manifest` to recursively generate a list of all assigned tasks. Similarly, `Task.targetManifest` generates a list of all queued targets, and `Task.targetPosManifest` generates a list of all queued target positions (even if targets are not visible). These last two methods are slightly more efficient than using `_.map(Task.manifest, task => task.target)`, since the full task objects are not instantiated.
+
+### (v1.3+) Chaining tasks
+
+As of `creep-tasks` v1.3, you can convert a list of tasks to single "chained" task object, with tasks successively set as parents by using `Tasks.chain([task1, task2, ...])`
