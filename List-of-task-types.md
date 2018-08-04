@@ -19,8 +19,10 @@ Class name | Target type | Description | Valid until
 `TaskReserve` | `StructureController` | reserves a controller | creep has no claim bodyparts or controller is owned or controller is reserved to max ticks
 `TaskSignController` | `StructureController` | signs a controller | controller signature matches `task.data.signature`
 `TaskTransfer` | Valid structures or `Creep` | transfers resources (default: energy) to a target | creep has insufficient resources or target is full
+`TaskTransferAll` | Valid structures or `Creep` | transfers all resources to a target | creep has no resources or target is full
 `TaskUpgrade` | `StructureController` | upgrades a controller | creep is out of energy or `controller.my` is false
 `TaskWithdraw` | Valid structures | withdraws resources (default: energy) from a target | creep carry is full or target has insufficient amount of resource
+`TaskWithdrawAll` | Valid structures | withdraws all resources from a target | creep carry is full or target has no remaining resources
 
 <sup>1</sup>Tasks are not optimized for [executing multiple actions in a single tick](http://docs.screeps.com/simultaneous-actions.html), so I would not advise using them to control combat creeps.
 
